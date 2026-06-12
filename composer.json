@@ -1,0 +1,49 @@
+{
+    "name": "oc/world-countries",
+    "type": "library",
+    "description": "Framework-agnostic access to world countries and ISO 3166-2 regions from bundled JSON datasets",
+    "keywords": [
+        "countries",
+        "regions",
+        "iso-3166",
+        "iso-3166-2",
+        "world-countries",
+        "geography",
+        "php"
+    ],
+    "homepage": "https://octacrafts.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "OctaCrafts",
+            "homepage": "https://octacrafts.com",
+            "role": "Organization"
+        },
+        {
+            "name": "Wasif Naeem",
+            "homepage": "https://github.com/Wasif-Naeem",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-json": "*",
+        "ext-mbstring": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Oc\\WorldCountries\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Oc\\WorldCountries\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}

@@ -1,0 +1,16 @@
+[
+    {
+        "alpha_2": "PK",
+        "alpha_3": "PAK",
+        "flag": "🇵🇰",
+        "name": "Pakistan",
+        "numeric": "586"
+    },
+    {
+        "alpha_2": "US",
+        "alpha_3": "USA",
+        "flag": "🇺🇸",
+        "name": "United States",
+        "numeric": "840"
+    }
+]

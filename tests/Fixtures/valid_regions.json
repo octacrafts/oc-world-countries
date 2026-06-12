@@ -1,0 +1,23 @@
+[
+    {
+        "country_alpha_2": "PK",
+        "country_alpha_3": "PAK",
+        "code": "PB",
+        "name": "Punjab",
+        "type": "Province"
+    },
+    {
+        "country_alpha_2": "PK",
+        "country_alpha_3": "PAK",
+        "code": "SD",
+        "name": "Sindh",
+        "type": "Province"
+    },
+    {
+        "country_alpha_2": "US",
+        "country_alpha_3": "USA",
+        "code": "CA",
+        "name": "California",
+        "type": "State"
+    }
+]
